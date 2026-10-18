@@ -107,7 +107,6 @@ The recorder uses `baseUrl`, `allowedOrigins` and `devCommand` from `demoflow.co
 - It does not record hovers by itself: use **Hover next**.
 - It records only the app window's main frame.
 - It does not ask to run the scenario when there is no terminal to answer.
-- Open bug: on a slow machine the recorder can capture an extra step ([#103](https://github.com/AndreyBegma/DemoFlow/issues/103)). Review the step list before saving.
 
 ## See also
 

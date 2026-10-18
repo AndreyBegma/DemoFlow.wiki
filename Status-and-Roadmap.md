@@ -13,7 +13,7 @@ What DemoFlow can do today, what ships in the next npm release, and what is plan
 | Cursor, click rings, zoom, captions, idle compression, failure card | built, in `0.1.0` |
 | `press` step and key badge | built on `develop` — next release |
 | `devCommand`: `run` starts the app | built on `develop` — next release |
-| `demoflow record` | built on `develop` — next release ([#103](https://github.com/AndreyBegma/DemoFlow/issues/103) open) |
+| `demoflow record` | built on `develop` — next release |
 | Rounded window frame and background | built on `develop` — next release |
 | Intro, scene and outro cards | **not built** — in progress ([#108](https://github.com/AndreyBegma/DemoFlow/issues/108)) |
 | Fade transitions | **not built** |
